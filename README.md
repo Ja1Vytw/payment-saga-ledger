@@ -17,10 +17,3 @@ Processar transferências com consistência, impedir cobrança duplicada e rever
 ## Status
 
 não iniciado
-
-## Ordem de implementação
-
-1. `distributed-rate-limiter`
-2. `notification-engine`
-3. `payment-saga-ledger` (este projeto)
-4. `reconciliation-system`
